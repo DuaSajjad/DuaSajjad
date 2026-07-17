@@ -6,7 +6,7 @@
 
 🤖 Aspiring AI & Machine Learning Engineer
 
-🐍 Currently learning Python and building real-world projects
+🐍 Currently building real-world Python projects and strengthening my programming fundamentals
 
 🚀 Passionate about AI, Problem Solving, and Continuous Learning
 
@@ -17,7 +17,16 @@
 - Python Programming
 - Object-Oriented Programming (OOP)
 - Git & GitHub
-- AI & Machine Learning (Upcoming)
+- Building Python Projects
+
+---
+
+## 🎯 Next Learning Goals
+
+- Data Structures & Algorithms
+- Database Systems (SQL)
+- AI & Machine Learning
+- Deep Learning
 
 ---
 
