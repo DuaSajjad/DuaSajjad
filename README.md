@@ -1,0 +1,81 @@
+# Hi there! 👋 I'm Dua Sajjad
+
+## 💻 About Me
+
+🎓 BSCS Student from Pakistan
+
+🤖 Aspiring AI & Machine Learning Engineer
+
+🐍 Currently learning Python and building real-world projects
+
+🚀 Passionate about AI, Problem Solving, and Continuous Learning
+
+---
+
+## 🚀 Current Learning
+
+- Python Programming
+- Object-Oriented Programming (OOP)
+- Git & GitHub
+- Data Structures & Algorithms
+- AI & Machine Learning (Upcoming)
+
+---
+
+## 🛠️ Tech Stack
+
+- Python
+- Git
+- GitHub
+- VS Code
+
+---
+
+## 📂 Featured Projects
+
+### 📌 DecodeLabs Internship
+
+- ✅ To-Do List
+- ✅ Expense Tracker
+
+### 📌 CodeAlpha Internship
+
+- ✅ Hangman Game
+- ✅ Stock Portfolio Tracker
+- ✅ Email Extractor
+
+---
+
+## 🎯 2026 Goals
+
+- Complete Python Mastery
+- Build AI/ML Projects
+- Learn Data Structures & Algorithms
+- Build a Professional Portfolio
+- Land an AI/ML Internship
+
+---
+
+## 📫 Connect with Me
+
+- GitHub: https://github.com/DuaSajjad
+- LinkedIn: www.linkedin.com/in/dua-sajjad
+
+---
+
+⭐ Thanks for visiting my profile!
+
+<!--
+**DuaSajjad/DuaSajjad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+
+Here are some ideas to get you started:
+
+- 🔭 I’m currently working on ...
+- 🌱 I’m currently learning ...
+- 👯 I’m looking to collaborate on ...
+- 🤔 I’m looking for help with ...
+- 💬 Ask me about ...
+- 📫 How to reach me: ...
+- 😄 Pronouns: ...
+- ⚡ Fun fact: ...
+-->
