@@ -17,7 +17,6 @@
 - Python Programming
 - Object-Oriented Programming (OOP)
 - Git & GitHub
-- Data Structures & Algorithms
 - AI & Machine Learning (Upcoming)
 
 ---
