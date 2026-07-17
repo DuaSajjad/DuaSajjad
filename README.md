@@ -2,22 +2,22 @@
 
 ## 💻 About Me
 
-🎓 BSCS Student from Lahore Pakistan
+🎓 BSCS Student from Pakistan
 
 🤖 Aspiring AI & Machine Learning Engineer
 
-🐍 Currently building real-world Python projects and strengthening my programming fundamentals
+🐍 Currently building real-world Python projects and strengthening my programming fundamentals.
 
-🚀 Passionate about AI, Problem Solving, and Continuous Learning
+🚀 Passionate about Artificial Intelligence, Problem Solving, and Continuous Learning.
 
 ---
 
-## 🚀 Current Learning
+## 🚀 Currently Learning
 
 - Python Programming
 - Object-Oriented Programming (OOP)
 - Git & GitHub
-- Building Python Projects
+- Building Real-World Python Projects
 
 ---
 
@@ -25,8 +25,10 @@
 
 - Data Structures & Algorithms
 - Database Systems (SQL)
-- AI & Machine Learning
+- Machine Learning
 - Deep Learning
+- Generative AI
+- Large Language Models (LLMs)
 
 ---
 
@@ -35,55 +37,57 @@
 - Python
 - Git
 - GitHub
-- VS Code
+- Visual Studio Code
 
 ---
 
 ## 📂 Featured Projects
 
-### 📌 DecodeLabs Internship
+### 🚀 CodeAlpha Python Internship
 
-- ✅ To-Do List
-- ✅ Expense Tracker
+- 🎮 Hangman Game
+- 📈 Stock Portfolio Tracker
+- 📧 Email Extractor
 
-### 📌 CodeAlpha Internship
+### 🚀 DecodeLabs Python Internship
 
-- ✅ Hangman Game
-- ✅ Stock Portfolio Tracker
-- ✅ Email Extractor
+- ✅ To-Do List Application
+- 💰 Expense Tracker
+
+---
+
+## 📈 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=DuaSajjad&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=DuaSajjad&layout=compact&theme=tokyonight)
+
+---
+
+## 🔥 GitHub Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=DuaSajjad&theme=tokyonight)
 
 ---
 
 ## 🎯 2026 Goals
 
-- Complete Python Mastery
-- Build AI/ML Projects
-- Learn Data Structures & Algorithms
-- Build a Professional Portfolio
-- Land an AI/ML Internship
+- ✅ Master Python Programming
+- ✅ Complete Python Internships
+- 🔄 Build AI & Machine Learning Projects
+- 🔄 Strengthen Problem-Solving Skills
+- 🔄 Build a Professional Developer Portfolio
+- 🔄 Become Internship & Job Ready
 
 ---
 
-## 📫 Connect with Me
+## 📫 Connect With Me
 
-- GitHub: https://github.com/DuaSajjad
-- LinkedIn: www.linkedin.com/in/dua-sajjad
+- 💼 LinkedIn: www.linkedin.com/in/dua-sajjad
+- 💻 GitHub: https://github.com/DuaSajjad
 
 ---
+
+> *"Success is built through consistency, curiosity, and continuous learning."*
 
 ⭐ Thanks for visiting my profile!
-
-<!--
-**DuaSajjad/DuaSajjad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
