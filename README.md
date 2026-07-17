@@ -2,7 +2,7 @@
 
 ## 💻 About Me
 
-🎓 BSCS Student from Pakistan
+🎓 BSCS Student from Lahore Pakistan
 
 🤖 Aspiring AI & Machine Learning Engineer
 
